@@ -5,7 +5,7 @@
 If you discover a security vulnerability in this project, please report it responsibly.
 
 **Please do NOT open a public GitHub issue for security vulnerabilities.**
-
+* GitHub security and support [report](enterprisegithub@gmail.com)
 Instead, please report them via GitHub's private vulnerability reporting feature:
 
 1. Go to the [Security tab](../../security) of this repository.
